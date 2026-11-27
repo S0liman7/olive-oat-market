@@ -93,7 +93,6 @@ js/shop.js        shop page: filters, search, sorting, FLIP animation
 js/product.js     product page
 assets/           screenshots and the social preview image
 ```
-
 ## Change things
 
 - **Add a product:** copy a line in `js/data.js` and change the values. `icon` must be one of the drawings in `js/icons.js` (the `art` list). Add `old:` with a higher price to put it on sale. The product gets its own page automatically.
