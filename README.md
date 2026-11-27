@@ -1,6 +1,6 @@
 # Olive & Oat Market
 
-An animated demo website for a made-up neighbourhood supermarket. It is plain HTML, CSS and JavaScript, with no framework, no build step and no image files: every food drawing is inline SVG.
+An animated demo website for a made-up neighbourhood supermarket. It is plain HTML, CSS and JavaScript, with no framework, no build step and no image files: every food drawing is inline SVG. The one library is [three.js](https://threejs.org/) (r128, MIT licence) for the 3D journey on the home page, bundled in `js/vendor/` so the site still works offline.
 
 **Live site:** https://s0liman7.github.io/olive-oat-market/
 
@@ -12,7 +12,7 @@ An animated demo website for a made-up neighbourhood supermarket. It is plain HT
 
 ## Features
 
-- **Home page:** hero, offer ticker, aisles, deals of the day with a live countdown, an animated delivery scene, how it works, numbers that count up, the weekly fresh box, a reviews carousel, a store map with live opening hours, and a newsletter.
+- **Home page:** hero, offer ticker, a scroll-driven 3D journey from the farm to your door (see below), aisles, deals of the day with a live countdown, an animated delivery scene, numbers that count up, the weekly fresh box, a reviews carousel, a store map with live opening hours, and a newsletter.
 - **Shop:** all 26 products, with aisle filters, live search (press `/` to jump to it), sorting, and "On sale only" and "Saved only" switches. The grid re-orders with a FLIP animation, and every filter is kept in the URL, so links can be shared.
 - **Product pages** (`product.html?id=...`): price and savings, quantity, favourite, storage and origin notes, and related products from the same aisle.
 - **Basket:** a slide-in drawer with a free-delivery progress bar, promo codes, checkout with delivery slots, and a fly-to-basket animation.
@@ -28,6 +28,21 @@ An animated demo website for a made-up neighbourhood supermarket. It is plain HT
 | `WELCOME10` | $10 off orders of $30 or more (the newsletter form gives it out) |
 
 Free delivery is judged on the subtotal before any discount.
+
+## 3D journey ("How it works")
+
+As you scroll the "How it works" section, a low-poly valley stays on screen and the camera flies through it, like a scroll-told product page:
+
+1. **The farm:** red barn, silo, a turning windmill, a tractor, hay bales, a scarecrow, a fenced lettuce field, pumpkins and an apple orchard.
+2. **Our store:** the shopfront with its striped awning and sign, crates of apples, oranges, lemons, limes and tomatoes, a chalkboard, staff and a shopper, and the vans in the car park.
+3. **The road:** the electric van drives the delivery along an asphalt road with kerbs and lane markings, past street lamps, a "30" sign and a bridge over a stream with ducks.
+4. **Your door:** the van parks, the courier walks the bag to the door, the door opens, and the kettle's steam rises from the chimney. The ETA card counts down from 12 minutes as you scroll.
+
+- Over the first view float 13 detailed 3D products (apple, orange, lemon, strawberry, bananas, carrot, avocado, croissant, cheese, milk, grapes, sourdough, tomato). Tap one and it goes into the real basket.
+- It follows the theme: in dark mode it becomes night, with stars, a moon, lit windows, glowing street lamps and van headlights. Sky and road colours come from the `--art-*` tokens.
+- Everything is built in code from three.js primitives, so there are no model files. three.js and the models load only when the section gets close, behind a 0-100% loader.
+- Phones get their own camera framing, fewer trees and no shadows. With reduced motion the camera jumps between the four stops and nothing loops. Without WebGL the cards still read over a painted sky.
+- Change the camera stops in `camWide` / `camTall` at the top of `build()` in `js/journey.js`, and the models in `js/journey-models.js`.
 
 ## Run it locally
 
@@ -89,6 +104,9 @@ js/data.js        aisles, products, prices, reviews and stores; edit this to cha
 js/main.js        shared: theme switch, header, scroll reveals, counters, toasts, page fade
 js/store.js       basket, promo codes, favourites, product cards, quick view, checkout
 js/home.js        home page: parallax, countdown, reviews carousel, map, newsletter
+js/journey.js     home page: the scroll-driven 3D journey (scene, camera path, van, day and night)
+js/journey-models.js  3D models built in code: produce, van, store, farm, houses, people
+js/vendor/three.min.js  three.js r128 (MIT), loaded only when the journey is near
 js/shop.js        shop page: filters, search, sorting, FLIP animation
 js/product.js     product page
 assets/           screenshots and the social preview image

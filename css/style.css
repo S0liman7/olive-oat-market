@@ -463,21 +463,42 @@ ul { margin: 0; padding: 0; list-style: none; }
 .scene-sign { position: absolute; left: var(--space-3); top: var(--space-3); display: flex; align-items: center; gap: var(--space-1); padding: var(--space-1) var(--space-1-5); border-radius: var(--radius-inner); background: var(--color-surface); color: var(--color-ink); font-size: 13px; font-weight: 600; box-shadow: var(--shadow-card); }
 .scene-sign .ico { width: 16px; height: 16px; color: var(--color-primary-ink); }
 
-/* ---------- 7. How it works ---------- */
-.steps { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-4); }
-.steps-line { position: absolute; left: 14%; width: 72%; top: var(--space-3); height: 88px; overflow: visible; pointer-events: none; }
-.steps-line path { fill: none; stroke: color-mix(in srgb, var(--color-primary) 35%, transparent); stroke-width: 2; stroke-dasharray: 8 8; stroke-linecap: round; }
-/* the line is "drawn" by sliding a page-coloured cover off it (transform only) */
-.steps-cover { position: absolute; left: 13%; width: 74%; top: var(--space-1); height: 120px; background: var(--color-bg); transform-origin: right; transition: transform var(--dur-slow) var(--ease-out) 200ms; }
-.steps.in-view .steps-cover { transform: scaleX(0); }
-html:not(.js) .steps-cover { display: none; }
-.step { position: relative; z-index: 1; text-align: center; padding: 0 var(--space-1); }
-.step-icon { position: relative; width: 96px; height: 96px; margin: 0 auto var(--space-3); border-radius: var(--radius-card); background: var(--color-surface); box-shadow: var(--shadow-card); display: grid; place-items: center; transition: transform var(--dur-fast) var(--ease-out); }
-.step:hover .step-icon { transform: translateY(-4px); }
-.step-icon .ico { width: 40px; height: 40px; color: var(--color-primary-ink); stroke-width: 1.75; }
-.step-num { position: absolute; top: calc(-1 * var(--space-1)); right: calc(-1 * var(--space-1)); width: 32px; height: 32px; border-radius: 50%; background: var(--color-primary-soft); color: var(--color-primary-ink); font-size: 13px; font-weight: 700; display: grid; place-items: center; box-shadow: 0 0 0 4px var(--color-bg); }
-.step h3 { font-size: 20px; margin-bottom: var(--space-1); }
-.step p { max-width: 22em; margin: 0 auto; }
+/* ---------- 7. How it works: the 3D journey ----------
+   The section is tall. .journey-stage sticks to the screen while the step cards scroll over it,
+   and js/journey.js flies the camera through the valley drawn in the canvas.
+   Without WebGL or JavaScript the cards sit on a painted sky-and-hills backdrop. */
+.journey { position: relative; background: var(--art-sky-bottom); }
+.journey-stage { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; background: linear-gradient(var(--art-sky-top), var(--art-sky-bottom) 52%, var(--art-hill) 52%, color-mix(in srgb, var(--art-hill) 60%, var(--art-tree))); }
+.journey-canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+.journey-loader { position: absolute; inset: 0; z-index: 2; display: grid; place-content: center; justify-items: center; gap: var(--space-1-5); background: var(--color-bg); transition: opacity var(--dur-med) var(--ease-out), visibility 0s linear var(--dur-med); }
+.journey-loader.is-hidden { opacity: 0; visibility: hidden; }
+html:not(.js) .journey-loader { display: none; }
+.journey-pct { font-family: var(--font-heading); font-weight: 700; font-size: clamp(3rem, 8vw, 5.5rem); line-height: 1; letter-spacing: -0.02em; color: var(--color-ink); font-variant-numeric: tabular-nums; }
+.journey-loader.is-done .journey-pct { color: var(--color-success); }
+.journey-loadbar { width: 220px; height: 6px; border-radius: var(--radius-pill); background: var(--color-primary-soft); overflow: hidden; }
+.journey-loadbar span { display: block; height: 100%; background: var(--color-primary); transform-origin: left; transform: scaleX(0); }
+.journey-loader small { font-size: 14px; }
+.journey-rail { position: absolute; left: 50%; bottom: var(--space-3); z-index: 1; display: flex; gap: var(--space-0-5); padding: var(--space-0-5); border-radius: var(--radius-pill); background: var(--color-surface); box-shadow: var(--shadow-card); transform: translateX(-50%); }
+.journey-rail span { padding: 6px 14px; border-radius: var(--radius-pill); font-size: 13px; font-weight: 600; color: var(--color-text); white-space: nowrap; }
+.journey-rail span.is-current { background: var(--color-primary); color: var(--color-on-dark); }
+.journey-steps { position: relative; z-index: 1; margin-top: -100vh; margin-top: -100svh; pointer-events: none; }
+.journey-chapter { display: flex; align-items: center; min-height: 120vh; min-height: 120svh; }
+.journey-intro { min-height: 100vh; min-height: 100svh; }
+.journey-chapter.is-right { justify-content: flex-end; }
+.journey-card { pointer-events: auto; max-width: 420px; padding: var(--space-4); border-radius: var(--radius-card); background: var(--color-surface); box-shadow: var(--shadow-card); }
+.journey-card h2 { font-size: clamp(2rem, 3.4vw, 2.75rem); }
+.journey-card h3 { font-size: clamp(1.375rem, 2vw, 1.625rem); margin: var(--space-1) 0; }
+.journey-card .lead { margin-top: var(--space-1-5); font-size: 17px; }
+.journey-card .hc-icon { margin-bottom: var(--space-2); }
+.journey-stop { font-size: 13px; font-weight: 600; color: var(--color-primary-ink); }
+.journey-tip { display: flex; align-items: center; gap: var(--space-1); margin-top: var(--space-2); font-size: 14px; font-weight: 600; color: var(--color-ink); }
+.journey-tip .ico { width: 18px; height: 18px; flex: none; color: var(--color-accent); }
+.is-flat .journey-tip, html:not(.js) .journey-tip { display: none; }
+.journey-eta { margin-top: var(--space-2); padding: var(--space-1-5) var(--space-2); border-radius: var(--radius-inner); background: var(--color-bg); font-size: 14px; line-height: 1.4; }
+.journey-eta strong { display: block; color: var(--color-ink); font-weight: 600; }
+.journey-eta small { color: var(--color-primary-ink); font-weight: 600; font-size: 13px; }
+.journey-bar { height: 6px; margin-top: var(--space-1); border-radius: var(--radius-pill); background: var(--color-primary-soft); overflow: hidden; }
+.journey-bar span { display: block; height: 100%; border-radius: inherit; background: var(--color-primary); transform-origin: left; transform: scaleX(.2); }
 
 /* ---------- 8. Stats & fresh box ---------- */
 .stats { position: relative; padding: var(--space-8) 0; background: var(--color-primary-soft); overflow: hidden; }
@@ -985,8 +1006,6 @@ fieldset { border: 0; padding: 0; margin: 0 0 var(--space-2); min-width: 0; }
   .hero-grid, .band-inner, .fb-grid, .stores-grid, .news-card { grid-template-columns: 1fr; }
   .hero-visual { max-width: 440px; }
   .cat-grid { grid-template-columns: repeat(2, 1fr); }
-  .steps { grid-template-columns: 1fr; gap: var(--space-6); }
-  .steps-line, .steps-cover { display: none; }
   .stats-grid { grid-template-columns: repeat(2, 1fr); row-gap: var(--space-5); }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .footer-grid > :first-child { grid-column: 1 / -1; }
@@ -1036,6 +1055,14 @@ fieldset { border: 0; padding: 0; margin: 0 0 var(--space-2); min-width: 0; }
   .shop-hero { padding-bottom: var(--space-4); }
   .t-card { padding: var(--space-3); }
   .marquee { font-size: 16px; }
+}
+
+@media (max-width: 699px) {
+  .journey-chapter { align-items: flex-end; padding-bottom: 12vh; padding-bottom: 12svh; }
+  .journey-intro { align-items: flex-start; padding-top: calc(var(--header-h) + var(--space-2)); padding-bottom: 0; }
+  .journey-chapter.is-right { justify-content: flex-start; }
+  .journey-card { max-width: none; width: 100%; padding: var(--space-3); }
+  .journey-rail { display: none; }
 }
 
 /* ---------- 18. Reduced motion: keep everything visible, drop the movement ---------- */

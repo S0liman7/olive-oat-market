@@ -163,6 +163,62 @@
     </div>
   </div>
 
+  <!-- ============ HOW IT WORKS: scroll-driven 3D journey (js/journey.js) ============ -->
+  <section class="journey" id="how" data-journey aria-labelledby="how-title">
+    <div class="journey-stage" aria-hidden="true">
+      <canvas class="journey-canvas"></canvas>
+      <div class="journey-loader">
+        <span class="journey-pct" data-journey-pct>0%</span>
+        <span class="journey-loadbar"><span data-journey-load></span></span>
+        <small>Planting the valley</small>
+      </div>
+      <div class="journey-rail" data-journey-rail><span>Farm</span><span>Store</span><span>Road</span><span>Your door</span></div>
+    </div>
+    <div class="journey-steps">
+      <div class="container journey-chapter journey-intro">
+        <div class="journey-card">
+          <span class="eyebrow">How it works</span>
+          <h2 id="how-title">From farm to fridge in 30 minutes</h2>
+          <p class="lead">Scroll to follow an order from the farm, through our store and down the road to your door.</p>
+          <p class="journey-tip"><svg class="ico" aria-hidden="true"><use href="#i-bag"></use></svg>Tap the floating food to add it to your basket.</p>
+        </div>
+      </div>
+      <article class="container journey-chapter">
+        <div class="journey-card">
+          <span class="hc-icon"><svg class="ico" aria-hidden="true"><use href="#i-leaf"></use></svg></span>
+          <span class="journey-stop">Stop 1 · The farm</span>
+          <h3>Grown by 250+ local farms</h3>
+          <p>Fruit and vegetables come from farms and makers close to your store, and arrive picked at their best.</p>
+        </div>
+      </article>
+      <article class="container journey-chapter is-right">
+        <div class="journey-card">
+          <span class="hc-icon"><svg class="ico" aria-hidden="true"><use href="#i-box"></use></svg></span>
+          <span class="journey-stop">Stop 2 · Your store</span>
+          <h3>Pick your favourites, we pack them fresh</h3>
+          <p>Browse 8,000+ products or reorder last week's shop in one tap. Our pickers choose the best of the shelf, like they would for themselves.</p>
+        </div>
+      </article>
+      <article class="container journey-chapter">
+        <div class="journey-card">
+          <span class="hc-icon"><svg class="ico" aria-hidden="true"><use href="#i-truck"></use></svg></span>
+          <span class="journey-stop">Stop 3 · On the road</span>
+          <h3>Our electric van sets off</h3>
+          <p>Vans leave the store every few minutes, so your groceries spend less time travelling. 100% electric, zero tailpipe emissions.</p>
+        </div>
+      </article>
+      <article class="container journey-chapter is-right">
+        <div class="journey-card">
+          <span class="hc-icon"><svg class="ico" aria-hidden="true"><use href="#i-pin"></use></svg></span>
+          <span class="journey-stop">Stop 4 · Your door</span>
+          <h3>At your door in 30</h3>
+          <p>Track your van live and get a ping the moment it pulls up.</p>
+          <div class="journey-eta"><strong>Your order is on its way</strong><small data-journey-eta>Arriving in 12 minutes</small><div class="journey-bar"><span data-journey-bar></span></div></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
   <!-- ============ AISLES ============ -->
   <section class="section" id="categories">
     <div class="container">
@@ -245,36 +301,6 @@
             <g class="wheel"><circle class="t-tire" cx="196" cy="104" r="18"/><circle class="t-hub" cx="196" cy="104" r="8"/><path class="t-spoke" d="M196 92v24M184 104h24" stroke-width="3"/></g>
           </svg>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ HOW IT WORKS ============ -->
-  <section class="section" id="how">
-    <div class="container">
-      <div class="section-head center" data-reveal>
-        <span class="eyebrow">How it works</span>
-        <h2>From farm to fridge in three steps</h2>
-        <p class="lead">No queues, no heavy bags. Just good food, picked by people who care about it.</p>
-      </div>
-      <div class="steps" data-inview>
-        <svg class="steps-line" viewBox="0 0 1000 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50C160 -10 330 110 500 50S840 -10 1000 50"/></svg>
-        <div class="steps-cover" aria-hidden="true"></div>
-        <article class="step" data-reveal style="--d:.09s">
-          <div class="step-icon"><svg class="ico" aria-hidden="true"><use href="#i-search"></use></svg><span class="step-num">01</span></div>
-          <h3>Pick your favourites</h3>
-          <p>Browse 8,000+ products or reorder last week's shop in one tap.</p>
-        </article>
-        <article class="step" data-reveal style="--d:.18s">
-          <div class="step-icon"><svg class="ico" aria-hidden="true"><use href="#i-box"></use></svg><span class="step-num">02</span></div>
-          <h3>We pack it fresh</h3>
-          <p>Our pickers choose the best of the shelf, like they would for themselves.</p>
-        </article>
-        <article class="step" data-reveal style="--d:.27s">
-          <div class="step-icon"><svg class="ico" aria-hidden="true"><use href="#i-truck"></use></svg><span class="step-num">03</span></div>
-          <h3>At your door in 30</h3>
-          <p>Track your van live and get a ping the moment it pulls up.</p>
-        </article>
       </div>
     </div>
   </section>
@@ -424,5 +450,6 @@
 <script src="js/main.js"></script>
 <script src="js/store.js"></script>
 <script src="js/home.js"></script>
+<script src="js/journey.js"></script>
 </body>
 </html>
