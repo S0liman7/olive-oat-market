@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop | Olive &amp; Oat Market</title>
+  <meta name="description" content="Shop fresh fruit, vegetables, bakery, dairy and pantry favourites at Olive & Oat Market. A demo supermarket website.">
+  <meta name="theme-color" content="#0F4C3A">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Olive &amp; Oat Market">
+  <meta property="og:title" content="Shop | Olive &amp; Oat Market">
+  <meta property="og:description" content="Fresh fruit, vegetables, bakery, dairy and pantry favourites. Filter by aisle, search and sort. A demo supermarket website.">
+  <meta property="og:url" content="https://s0liman7.github.io/olive-oat-market/shop.html">
+  <meta property="og:image" content="https://s0liman7.github.io/olive-oat-market/assets/social-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230F4C3A'/%3E%3Cpath d='M18 44c0-15 9-25 28-25 0 17-11 27-26 27' fill='%23E8F1EC'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>(function (d) { d.classList.add('js'); var t = null; try { t = localStorage.getItem('oo-theme'); } catch (e) {} if (t !== 'light' && t !== 'dark') t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; d.setAttribute('data-theme', t); })(document.documentElement);</script>
+</head>
+<body class="page-shop">
+<script src="js/icons.js"></script>
+<a class="skip-link" href="#products">Skip to products</a>
+<div class="scroll-progress" aria-hidden="true"></div>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div class="ticker" aria-label="Store news">
+      <ul>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-truck"></use></svg>Free delivery on orders over $35</li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-clock"></use></svg>Open every day, 7 am to 11 pm</li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-leaf"></use></svg>Fresh from 250+ local farms and makers</li>
+        <li aria-hidden="true"><svg class="ico" aria-hidden="true"><use href="#i-truck"></use></svg>Free delivery on orders over $35</li>
+      </ul>
+    </div>
+    <nav class="topbar-links" aria-label="Help">
+      <a href="index.html#stores">Find a store</a>
+      <a href="index.html#how">Delivery info</a>
+      <a href="index.html#newsletter">Get $10 off</a>
+    </nav>
+  </div>
+</div>
+
+<header class="site-header" data-header>
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="Olive and Oat Market, home">
+      <svg class="logo-mark" aria-hidden="true"><use href="#i-logo"></use></svg>
+      <span>Olive &amp; Oat<small>Market</small></span>
+    </a>
+    <nav class="main-nav" id="main-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="shop.html" aria-current="page">Shop</a>
+      <a href="index.html#deals">Deals</a>
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#stores">Stores</a>
+      <a class="nav-saved" href="shop.html?saved=1">Saved items</a>
+    </nav>
+    <div class="header-actions">
+      <a class="icon-btn saved-btn" href="shop.html?saved=1" aria-label="Saved items"><svg class="ico" aria-hidden="true"><use href="#i-heart"></use></svg><span class="saved-count" data-saved-count hidden>0</span></a>
+      <button class="icon-btn theme-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode"><svg class="ico i-moon" aria-hidden="true"><use href="#i-moon"></use></svg><svg class="ico i-sun" aria-hidden="true"><use href="#i-sun"></use></svg></button>
+      <button class="cart-btn" type="button" data-cart-open aria-label="Open basket">
+        <svg class="ico" aria-hidden="true"><use href="#i-bag"></use></svg>
+        <span class="cart-label">Basket</span>
+        <span class="cart-count" data-cart-count>0</span>
+      </button>
+      <button class="menu-btn" type="button" data-menu aria-expanded="false" aria-controls="main-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="shop-hero">
+    <div class="shop-deco" aria-hidden="true">
+      <span class="float s1"><svg class="art"><use href="#i-pepper"></use></svg></span>
+      <span class="float s2"><svg class="art"><use href="#i-banana"></use></svg></span>
+      <span class="float s3"><svg class="art"><use href="#i-egg"></use></svg></span>
+      <span class="float s4"><svg class="art"><use href="#i-tomato"></use></svg></span>
+    </div>
+    <div class="container">
+      <nav class="crumbs" aria-label="Breadcrumb" data-anim="fade" style="--step:1"><a href="index.html">Home</a><svg class="ico" aria-hidden="true"><use href="#i-chev-right"></use></svg><span aria-current="page">Shop</span></nav>
+      <h1><span class="line" data-anim style="--step:2">Shop the market</span></h1>
+      <p class="lead" data-anim style="--step:3">Fresh from the farm, the bakery and the dairy. Tap a product for details, or drop it straight into your basket.</p>
+      <div class="shop-tools" data-anim style="--step:4">
+        <div class="search" id="search">
+          <svg class="ico" aria-hidden="true"><use href="#i-search"></use></svg>
+          <label class="sr-only" for="q">Search products</label>
+          <input id="q" type="search" placeholder="Search apples, bread, coffee..." autocomplete="off" data-search>
+          <button class="search-clear" type="button" data-search-clear aria-label="Clear search" hidden><svg class="ico" aria-hidden="true"><use href="#i-x"></use></svg></button>
+          <kbd aria-hidden="true">/</kbd>
+        </div>
+        <label class="sort"><span>Sort</span>
+          <select data-sort>
+            <option value="featured">Featured</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+            <option value="rating">Top rated</option>
+            <option value="name">Name A to Z</option>
+          </select>
+        </label>
+      </div>
+    </div>
+  </section>
+
+  <section class="shop-body" id="products" aria-label="Products">
+    <div class="container">
+      <div class="shop-bar">
+        <div class="chips" data-chips role="group" aria-label="Aisles"></div>
+      </div>
+      <div class="results-bar">
+        <p data-result-count aria-live="polite"></p>
+        <div class="toggles">
+          <label class="toggle"><input type="checkbox" data-only-saved><span class="toggle-track" aria-hidden="true"></span>Saved only</label>
+          <label class="toggle"><input type="checkbox" data-only-deals><span class="toggle-track" aria-hidden="true"></span>On sale only</label>
+        </div>
+      </div>
+      <div class="product-grid" data-grid></div>
+      <div class="empty-state" data-empty hidden>
+        <div class="empty-art" aria-hidden="true"><svg class="art"><use href="#i-basket"></use></svg><span class="mag"><svg class="ico"><use href="#i-search"></use></svg></span></div>
+        <h3 data-empty-title>Nothing on this shelf</h3>
+        <p data-empty-text>Try another word, or look through every aisle.</p>
+        <button class="btn" type="button" data-reset>Show all products</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="perks" aria-label="Why shop with us">
+    <div class="container perk-grid" data-stagger>
+      <div class="perk"><span class="hc-icon"><svg class="ico" aria-hidden="true"><use href="#i-truck"></use></svg></span><div><strong>30 minute delivery</strong><small>Every day, 7 am to 11 pm</small></div></div>
+      <div class="perk"><span class="hc-icon"><svg class="ico" aria-hidden="true"><use href="#i-shield"></use></svg></span><div><strong>Freshness promise</strong><small>Not perfect? Full refund.</small></div></div>
+      <div class="perk"><span class="hc-icon"><svg class="ico" aria-hidden="true"><use href="#i-leaf"></use></svg></span><div><strong>Local first</strong><small>250+ farms and makers</small></div></div>
+      <div class="perk"><span class="hc-icon"><svg class="ico" aria-hidden="true"><use href="#i-tag"></use></svg></span><div><strong>Fair prices</strong><small>New deals every morning</small></div></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="index.html" aria-label="Olive and Oat Market, home"><svg class="logo-mark" aria-hidden="true"><use href="#i-logo"></use></svg><span>Olive &amp; Oat<small>Market</small></span></a>
+        <p class="footer-about">A neighbourhood supermarket with a soft spot for local farms, honest prices and very fast vans.</p>
+        <ul class="footer-contact">
+          <li><svg class="ico" aria-hidden="true"><use href="#i-phone"></use></svg>(555) 014-0000</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-clock"></use></svg>Every day, 7 am to 11 pm</li>
+        </ul>
+      </div>
+      <div><h4>Shop</h4><ul class="footer-links"><li><a href="shop.html?cat=fruits">Fruits</a></li><li><a href="shop.html?cat=vegetables">Vegetables</a></li><li><a href="shop.html?cat=bakery">Bakery</a></li><li><a href="shop.html?cat=dairy">Dairy &amp; Eggs</a></li><li><a href="index.html#deals">Today's deals</a></li></ul></div>
+      <div><h4>Help</h4><ul class="footer-links"><li><a href="index.html#how">Delivery info</a></li><li><a href="index.html#box">Fresh box</a></li><li><a href="index.html#stores">Find a store</a></li><li><a href="index.html#newsletter">Newsletter</a></li></ul></div>
+      <div><h4>Company</h4><ul class="footer-links"><li><a href="index.html#categories">Our aisles</a></li><li><a href="index.html#how">Our promise</a></li><li><a href="index.html#stores">Our stores</a></li><li><a href="index.html">Home</a></li></ul></div>
+    </div>
+    <div class="footer-word" aria-hidden="true">Olive &amp; Oat</div>
+    <div class="footer-bottom"><span>&copy; <span data-year>2026</span> Olive &amp; Oat Market. A demo website: the store, products and people are made up.</span><span>Made with fresh ingredients</span></div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" data-to-top aria-label="Back to top">
+  <svg class="ring" viewBox="0 0 54 54" aria-hidden="true"><circle class="ring-bg" cx="27" cy="27" r="24"/><circle class="ring-fg" cx="27" cy="27" r="24"/></svg>
+  <svg class="ico" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/store.js"></script>
+<script src="js/shop.js"></script>
+</body>
+</html>

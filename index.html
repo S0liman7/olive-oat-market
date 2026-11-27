@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Olive &amp; Oat Market | Fresh groceries, delivered fast</title>
+  <meta name="description" content="Olive & Oat Market: hand-picked fruit, warm bread and everyday essentials from local farms, delivered in about 30 minutes. A demo supermarket website.">
+  <meta name="theme-color" content="#0F4C3A">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Olive &amp; Oat Market">
+  <meta property="og:title" content="Olive &amp; Oat Market | Fresh groceries, delivered fast">
+  <meta property="og:description" content="Hand-picked fruit, warm bread and everyday essentials, delivered in about 30 minutes. An animated demo supermarket website.">
+  <meta property="og:url" content="https://s0liman7.github.io/olive-oat-market/">
+  <meta property="og:image" content="https://s0liman7.github.io/olive-oat-market/assets/social-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230F4C3A'/%3E%3Cpath d='M18 44c0-15 9-25 28-25 0 17-11 27-26 27' fill='%23E8F1EC'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>(function (d) { d.classList.add('js'); var t = null; try { t = localStorage.getItem('oo-theme'); } catch (e) {} if (t !== 'light' && t !== 'dark') t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; d.setAttribute('data-theme', t); })(document.documentElement);</script>
+</head>
+<body class="page-home">
+<script src="js/icons.js"></script>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="scroll-progress" aria-hidden="true"></div>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div class="ticker" aria-label="Store news">
+      <ul>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-truck"></use></svg>Free delivery on orders over $35</li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-clock"></use></svg>Open every day, 7 am to 11 pm</li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-leaf"></use></svg>Fresh from 250+ local farms and makers</li>
+        <li aria-hidden="true"><svg class="ico" aria-hidden="true"><use href="#i-truck"></use></svg>Free delivery on orders over $35</li>
+      </ul>
+    </div>
+    <nav class="topbar-links" aria-label="Help">
+      <a href="#stores">Find a store</a>
+      <a href="#how">Delivery info</a>
+      <a href="#newsletter">Get $10 off</a>
+    </nav>
+  </div>
+</div>
+
+<header class="site-header" data-header>
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="Olive and Oat Market, home">
+      <svg class="logo-mark" aria-hidden="true"><use href="#i-logo"></use></svg>
+      <span>Olive &amp; Oat<small>Market</small></span>
+    </a>
+    <nav class="main-nav" id="main-nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="#deals">Deals</a>
+      <a href="#how">How it works</a>
+      <a href="#stores">Stores</a>
+      <a class="nav-saved" href="shop.html?saved=1">Saved items</a>
+    </nav>
+    <div class="header-actions">
+      <a class="icon-btn icon-search" href="shop.html#search" aria-label="Search products"><svg class="ico" aria-hidden="true"><use href="#i-search"></use></svg></a>
+      <a class="icon-btn saved-btn" href="shop.html?saved=1" aria-label="Saved items"><svg class="ico" aria-hidden="true"><use href="#i-heart"></use></svg><span class="saved-count" data-saved-count hidden>0</span></a>
+      <button class="icon-btn theme-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode"><svg class="ico i-moon" aria-hidden="true"><use href="#i-moon"></use></svg><svg class="ico i-sun" aria-hidden="true"><use href="#i-sun"></use></svg></button>
+      <button class="cart-btn" type="button" data-cart-open aria-label="Open basket">
+        <svg class="ico" aria-hidden="true"><use href="#i-bag"></use></svg>
+        <span class="cart-label">Basket</span>
+        <span class="cart-count" data-cart-count>0</span>
+      </button>
+      <button class="menu-btn" type="button" data-menu aria-expanded="false" aria-controls="main-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="pill" data-anim="fade" style="--step:1"><span class="dot-live"></span>Delivering now, in about 30 minutes</span>
+        <h1 class="hero-title">
+          <span class="line" data-anim style="--step:2">Fresh groceries,</span>
+          <span class="line" data-anim style="--step:3"><em>delivered<svg class="underline" viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 14C40 5 90 4 120 8s50 5 77-3"/></svg></em> before</span>
+          <span class="line" data-anim style="--step:4">the kettle boils.</span>
+        </h1>
+        <p class="lead hero-sub" data-anim style="--step:6">Hand-picked fruit, warm bread and everyday essentials from local farms. Packed with care and at your door in as little as 30 minutes.</p>
+        <div class="hero-cta" data-anim style="--step:7">
+          <a class="btn btn-lg" href="shop.html">Start shopping <svg class="ico ico-go" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          <a class="btn btn-lg btn-secondary" href="#deals">See today's deals</a>
+        </div>
+        <ul class="hero-trust" data-anim style="--step:8">
+          <li><strong><span data-count="4.9" data-decimals="1">0</span><svg class="ico" aria-hidden="true"><use href="#i-star"></use></svg></strong><span class="label">average rating</span></li>
+          <li><strong data-count="120" data-suffix="k+">0</strong><span class="label">happy homes</span></li>
+          <li><strong data-count="30" data-suffix=" min">0</strong><span class="label">average delivery</span></li>
+        </ul>
+      </div>
+
+      <div class="hero-visual" data-parallax-root aria-hidden="true">
+        <div class="hero-ring"></div>
+        <div class="hero-blob layer" data-depth="0.3"></div>
+        <div class="layer bag-layer" data-depth="0.5">
+          <svg class="hero-bag hero-art" viewBox="0 0 400 440">
+            <defs><clipPath id="bagClip"><rect x="-60" y="-200" width="520" height="625"/></clipPath></defs>
+            <g clip-path="url(#bagClip)">
+              <g transform="rotate(16 259 135)">
+                <rect class="a-bread" x="236" y="20" width="48" height="220" rx="24"/>
+                <path class="a-bread-score" d="M248 60l22 9M248 95l22 9M248 130l22 9M248 165l22 9" stroke-width="6" stroke-linecap="round"/>
+              </g>
+              <path class="a-leaf" d="M92 200c-26-46-16-104 22-130 12 36 14 84 0 130z"/>
+              <path class="a-leaf-light" d="M118 200c0-58 22-104 62-120 0 46-16 92-46 120z"/>
+              <path class="a-leaf-stem" d="M100 196c2-34 8-62 18-92M124 198c8-36 20-66 40-94" stroke-width="4" fill="none" stroke-linecap="round"/>
+              <use href="#i-milk" x="150" y="40" width="130" height="150"/>
+              <use href="#i-carrot" x="40" y="70" width="110" height="110"/>
+            </g>
+            <path class="a-kraft" d="M58 176H342L320 418Q318 432 304 432H96Q82 432 80 418Z"/>
+            <path class="a-kraft-dark" d="M58 176H342L339 208H61Z"/>
+            <path class="a-kraft-shade" d="M300 208H339L320 418Q318 432 304 432H288Z"/>
+            <circle class="a-label" cx="200" cy="300" r="56"/>
+            <use href="#i-logo" x="170" y="270" width="60" height="60"/>
+            <text class="a-kraft-ink svg-heading" x="200" y="392" text-anchor="middle" font-size="26">Olive &amp; Oat</text>
+            <use href="#i-apple" x="66" y="128" width="96" height="96"/>
+            <use href="#i-orange" x="254" y="140" width="84" height="84"/>
+          </svg>
+        </div>
+        <span class="layer float f1" data-depth="0.9"><svg class="art"><use href="#i-strawberry"></use></svg></span>
+        <span class="layer float f2" data-depth="0.7"><svg class="art"><use href="#i-avocado"></use></svg></span>
+        <span class="layer float f3" data-depth="1"><svg class="art"><use href="#i-croissant"></use></svg></span>
+        <span class="layer float f4" data-depth="0.6"><svg class="art"><use href="#i-lemon"></use></svg></span>
+        <span class="layer float f5" data-depth="0.8"><svg class="art"><use href="#i-cheese"></use></svg></span>
+        <span class="layer float f6" data-depth="1"><svg class="art"><use href="#i-grapes"></use></svg></span>
+        <div class="layer hero-card card-delivery" data-depth="0.6">
+          <span class="hc-icon"><svg class="ico"><use href="#i-truck"></use></svg></span>
+          <div class="hc-body"><strong>Your order is on its way</strong><small>Arriving in 12 minutes</small><div class="hc-track"><span></span></div></div>
+        </div>
+        <div class="layer hero-card card-fresh" data-depth="0.7">
+          <span class="hc-icon"><svg class="ico"><use href="#i-shield"></use></svg></span>
+          <div><strong>Freshness promise</strong><small>Not perfect? Full refund.</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee-wrap" role="region" aria-label="Today at Olive and Oat" data-reveal>
+    <div class="marquee marquee-a">
+      <div class="marquee-track">
+        <span class="mq-item"><svg class="art" aria-hidden="true"><use href="#i-strawberry"></use></svg>Strawberries 2 for $8</span><span class="mq-dot"></span>
+        <span class="mq-item"><svg class="art" aria-hidden="true"><use href="#i-bread"></use></svg>Sourdough baked at 6 am</span><span class="mq-dot"></span>
+        <span class="mq-item"><svg class="art" aria-hidden="true"><use href="#i-avocado"></use></svg>Avocados ripe for tonight</span><span class="mq-dot"></span>
+        <span class="mq-item"><svg class="art" aria-hidden="true"><use href="#i-fish"></use></svg>Salmon 10% off</span><span class="mq-dot"></span>
+        <span class="mq-item"><svg class="art" aria-hidden="true"><use href="#i-coffee"></use></svg>New: cold brew</span><span class="mq-dot"></span>
+      </div>
+    </div>
+    <div class="marquee marquee-b" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="mq-item">Free delivery over $35</span><span class="mq-dot"></span>
+        <span class="mq-item">30 minute delivery</span><span class="mq-dot"></span>
+        <span class="mq-item">250+ local farms</span><span class="mq-dot"></span>
+        <span class="mq-item">Freshness promise</span><span class="mq-dot"></span>
+        <span class="mq-item">Open 7 am to 11 pm</span><span class="mq-dot"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ AISLES ============ -->
+  <section class="section" id="categories">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <div>
+          <span class="eyebrow">Shop by aisle</span>
+          <h2>Everything for your kitchen</h2>
+        </div>
+        <a class="link-arrow" href="shop.html">Browse all products <svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+      </div>
+      <div class="cat-grid" data-cats data-stagger></div>
+    </div>
+  </section>
+
+  <!-- ============ DEALS ============ -->
+  <section class="section section-surface deals" id="deals">
+    <div class="container">
+      <div class="deals-head" data-reveal>
+        <div>
+          <span class="eyebrow">Deals of the day</span>
+          <h2 class="h2">Fresh prices, today only</h2>
+        </div>
+        <div class="countdown" data-countdown role="timer">
+          <div class="cd-unit"><span class="cd-num" data-cd="h">00</span><small>hours</small></div>
+          <span class="cd-sep" aria-hidden="true">:</span>
+          <div class="cd-unit"><span class="cd-num" data-cd="m">00</span><small>mins</small></div>
+          <span class="cd-sep" aria-hidden="true">:</span>
+          <div class="cd-unit"><span class="cd-num" data-cd="s">00</span><small>secs</small></div>
+        </div>
+      </div>
+      <div class="product-grid" data-deals data-stagger></div>
+      <div class="deals-foot" data-reveal><a class="btn btn-lg btn-secondary" href="shop.html">See all 26 products <svg class="ico ico-go" aria-hidden="true"><use href="#i-arrow"></use></svg></a></div>
+    </div>
+  </section>
+
+  <!-- ============ DELIVERY BAND ============ -->
+  <section class="delivery-band" aria-labelledby="delivery-title">
+    <div class="container band-inner">
+      <div class="band-copy" data-reveal>
+        <span class="eyebrow">Fast and free</span>
+        <h2 id="delivery-title" class="h2">Free delivery on every order over $35</h2>
+        <p class="lead">Our electric vans leave the store every few minutes, so your groceries spend less time travelling and more time being delicious.</p>
+        <ul class="band-points">
+          <li><svg class="ico" aria-hidden="true"><use href="#i-clock"></use></svg>Delivery in about 30 minutes, 7 am to 11 pm</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-leaf"></use></svg>100% electric fleet, zero tailpipe emissions</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-pin"></use></svg>Live tracking from our door to yours</li>
+        </ul>
+        <a class="btn btn-lg btn-light" href="shop.html">Fill your basket <svg class="ico ico-go" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+      </div>
+      <div class="scene" data-reveal aria-hidden="true">
+        <div class="sun"></div>
+        <div class="clouds"><span class="cloud c1"></span><span class="cloud c2"></span><span class="cloud c3"></span><span class="cloud c4"></span><span class="cloud c5"></span><span class="cloud c6"></span></div>
+        <svg class="hills" viewBox="0 0 2400 130" preserveAspectRatio="none">
+          <defs><pattern id="hillTile" width="600" height="130" patternUnits="userSpaceOnUse"><path class="s-hill" d="M0 130V80C100 20 200 20 300 60S500 140 600 80V130Z"/></pattern></defs>
+          <rect width="2400" height="130" fill="url(#hillTile)"/>
+        </svg>
+        <svg class="trees" viewBox="0 0 1920 90" preserveAspectRatio="none">
+          <defs><pattern id="treeTile" width="320" height="90" patternUnits="userSpaceOnUse">
+            <rect class="s-trunk" x="38" y="50" width="8" height="40"/><circle class="s-tree" cx="42" cy="42" r="24"/>
+            <rect class="s-trunk" x="148" y="60" width="6" height="30"/><circle class="s-tree-light" cx="151" cy="54" r="16"/>
+            <rect class="s-trunk" x="238" y="44" width="8" height="46"/><path class="s-tree" d="M242 6l24 44h-48z"/>
+          </pattern></defs>
+          <rect width="1920" height="90" fill="url(#treeTile)"/>
+        </svg>
+        <div class="road"><div class="road-lines"></div></div>
+        <div class="scene-sign"><svg class="ico"><use href="#i-clock"></use></svg>ETA 12 min</div>
+        <div class="truck">
+          <svg viewBox="0 0 250 130">
+            <g class="speed" stroke-width="4" stroke-linecap="round"><path d="M-48 40H-8"/><path d="M-64 62H-12"/><path d="M-44 84H-8"/></g>
+            <rect class="t-box" x="10" y="10" width="148" height="86" rx="12"/>
+            <rect class="t-stripe" x="10" y="70" width="148" height="12"/>
+            <use href="#i-logo" x="22" y="22" width="40" height="40"/>
+            <text class="t-brand svg-heading" x="68" y="40" font-size="15">Olive &amp; Oat</text>
+            <text class="t-slogan" x="68" y="57" font-size="10.5">fresh in 30 min</text>
+            <path class="t-cab" d="M160 34h44c6 0 10 3 13 8l18 26c2 3 3 6 3 9v15c0 3-2 5-5 5h-73z"/>
+            <path class="t-window" d="M170 42h30c3 0 5 1 7 3l13 19h-50z"/>
+            <rect class="t-light" x="228" y="76" width="10" height="8" rx="2"/>
+            <rect class="t-chassis" x="6" y="94" width="232" height="10" rx="5"/>
+            <g class="wheel"><circle class="t-tire" cx="58" cy="104" r="18"/><circle class="t-hub" cx="58" cy="104" r="8"/><path class="t-spoke" d="M58 92v24M46 104h24" stroke-width="3"/></g>
+            <g class="wheel"><circle class="t-tire" cx="196" cy="104" r="18"/><circle class="t-hub" cx="196" cy="104" r="8"/><path class="t-spoke" d="M196 92v24M184 104h24" stroke-width="3"/></g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="section" id="how">
+    <div class="container">
+      <div class="section-head center" data-reveal>
+        <span class="eyebrow">How it works</span>
+        <h2>From farm to fridge in three steps</h2>
+        <p class="lead">No queues, no heavy bags. Just good food, picked by people who care about it.</p>
+      </div>
+      <div class="steps" data-inview>
+        <svg class="steps-line" viewBox="0 0 1000 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50C160 -10 330 110 500 50S840 -10 1000 50"/></svg>
+        <div class="steps-cover" aria-hidden="true"></div>
+        <article class="step" data-reveal style="--d:.09s">
+          <div class="step-icon"><svg class="ico" aria-hidden="true"><use href="#i-search"></use></svg><span class="step-num">01</span></div>
+          <h3>Pick your favourites</h3>
+          <p>Browse 8,000+ products or reorder last week's shop in one tap.</p>
+        </article>
+        <article class="step" data-reveal style="--d:.18s">
+          <div class="step-icon"><svg class="ico" aria-hidden="true"><use href="#i-box"></use></svg><span class="step-num">02</span></div>
+          <h3>We pack it fresh</h3>
+          <p>Our pickers choose the best of the shelf, like they would for themselves.</p>
+        </article>
+        <article class="step" data-reveal style="--d:.27s">
+          <div class="step-icon"><svg class="ico" aria-hidden="true"><use href="#i-truck"></use></svg><span class="step-num">03</span></div>
+          <h3>At your door in 30</h3>
+          <p>Track your van live and get a ping the moment it pulls up.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATS ============ -->
+  <section class="stats" aria-label="Olive and Oat in numbers">
+    <div class="container stats-grid" data-stagger>
+      <div class="stat"><strong data-count="250" data-suffix="+">0</strong><span>local farms and makers</span></div>
+      <div class="stat"><strong data-count="8000" data-suffix="+">0</strong><span>products on our shelves</span></div>
+      <div class="stat"><strong data-count="24">0</strong><span>neighbourhood stores</span></div>
+      <div class="stat"><strong data-count="98" data-suffix="%">0</strong><span>orders on time</span></div>
+    </div>
+  </section>
+
+  <!-- ============ FRESH BOX ============ -->
+  <section class="section" id="box">
+    <div class="container fb-grid">
+      <div class="fb-visual" data-inview data-reveal aria-hidden="true">
+        <div class="fb-glow"></div>
+        <div class="fb-items">
+          <span class="fb-item" style="--n:0;left:0;--y:-8px;--rot:-10deg;--s:84px;--t:5s"><svg class="art"><use href="#i-broccoli"></use></svg></span>
+          <span class="fb-item" style="--n:1;left:22%;--y:-64px;--rot:6deg;--s:76px;--t:6s"><svg class="art"><use href="#i-pepper"></use></svg></span>
+          <span class="fb-item" style="--n:2;left:42%;--y:-28px;--rot:-4deg;--s:88px;--t:5.5s"><svg class="art"><use href="#i-bread"></use></svg></span>
+          <span class="fb-item" style="--n:3;left:62%;--y:-72px;--rot:8deg;--s:72px;--t:4.5s"><svg class="art"><use href="#i-tomato"></use></svg></span>
+          <span class="fb-item" style="--n:4;left:76%;--y:-6px;--rot:14deg;--s:80px;--t:6s"><svg class="art"><use href="#i-carrot"></use></svg></span>
+        </div>
+        <div class="box">
+          <div class="flap flap-l"></div><div class="flap flap-r"></div>
+          <div class="box-body"><span class="box-label"><svg class="art"><use href="#i-logo"></use></svg>Weekly Fresh Box</span></div>
+        </div>
+        <div class="fb-shadow"></div>
+      </div>
+      <div class="fb-copy" data-reveal>
+        <span class="eyebrow">Weekly fresh box</span>
+        <h2 class="h2">A box of the season, every Friday</h2>
+        <p class="lead">Seasonal fruit and vegetables, a loaf from our bakery and three easy recipes, chosen by our chefs and delivered before the weekend.</p>
+        <ul class="check-list" data-inview>
+          <li><span class="tick"><svg class="ico" aria-hidden="true" style="--d:.2s"><use href="#i-check"></use></svg></span>Skip, pause or cancel any week, no strings</li>
+          <li><span class="tick"><svg class="ico" aria-hidden="true" style="--d:.29s"><use href="#i-check"></use></svg></span>Feeds two to four people, with recipe cards</li>
+          <li><span class="tick"><svg class="ico" aria-hidden="true" style="--d:.38s"><use href="#i-check"></use></svg></span>Plastic-free packaging that goes in your recycling</li>
+        </ul>
+        <div class="fb-price">
+          <p>From <strong>$24</strong> / week</p>
+          <a class="btn btn-lg" href="shop.html?cat=vegetables">Build my box <svg class="ico ico-go" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="section section-surface testimonials" aria-labelledby="reviews-title">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <div>
+          <span class="eyebrow">Loved by neighbours</span>
+          <h2 id="reviews-title">4.9 stars from 18,000 reviews</h2>
+        </div>
+      </div>
+      <div class="carousel" data-carousel data-reveal>
+        <div class="carousel-viewport"><div class="carousel-track"></div></div>
+        <div class="carousel-ctrl">
+          <button class="icon-btn" type="button" data-prev aria-label="Previous reviews"><svg class="ico" aria-hidden="true"><use href="#i-chev-left"></use></svg></button>
+          <div class="dots"></div>
+          <button class="icon-btn" type="button" data-next aria-label="Next reviews"><svg class="ico" aria-hidden="true"><use href="#i-chev-right"></use></svg></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STORES ============ -->
+  <section class="section" id="stores">
+    <div class="container stores-grid">
+      <div class="stores-copy" data-reveal>
+        <span class="eyebrow">Visit us</span>
+        <h2 class="h2">A store around the corner</h2>
+        <p class="lead">Pop in for warm bread, a chat with our butchers or a coffee from the counter. Choose a store to see it on the map.</p>
+        <ul class="store-list" data-stores></ul>
+      </div>
+      <div class="map" data-map data-inview data-reveal>
+        <svg viewBox="0 0 500 400" aria-hidden="true">
+          <rect class="m-land" width="500" height="400"/>
+          <path class="m-water" d="M-20 300C80 260 120 330 220 300S380 200 520 230" stroke-width="34" fill="none"/>
+          <rect class="m-park" x="300" y="250" width="150" height="110" rx="20"/>
+          <rect class="m-park" x="30" y="40" width="120" height="90" rx="16"/>
+          <circle class="m-tree" cx="60" cy="70" r="12"/><circle class="m-tree" cx="110" cy="95" r="16"/><circle class="m-tree" cx="350" cy="300" r="18"/><circle class="m-tree" cx="410" cy="280" r="12"/>
+          <g class="m-road" stroke-width="16" stroke-linecap="round" fill="none">
+            <path d="M0 180H500"/><path d="M250 0V400"/><path d="M60 0V400"/><path d="M440 0V400"/><path d="M0 60H500"/><path d="M160 180L330 0"/>
+          </g>
+          <g class="m-dash" stroke-width="2" stroke-dasharray="8 8" fill="none"><path d="M0 180H500"/><path d="M250 0V400"/></g>
+          <g><rect class="m-block" x="80" y="200" width="70" height="60" rx="8"/><rect class="m-block" x="170" y="200" width="60" height="80" rx="8"/><rect class="m-block" x="270" y="80" width="60" height="80" rx="8"/><rect class="m-block" x="350" y="80" width="70" height="60" rx="8"/><rect class="m-block" x="270" y="190" width="150" height="40" rx="8"/></g>
+          <g class="map-car"><rect class="m-car" x="-12" y="-7" width="24" height="14" rx="4"/><rect class="m-car-window" x="2" y="-5" width="7" height="10" rx="2"/></g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NEWSLETTER ============ -->
+  <section class="section" id="newsletter" style="padding-bottom:0">
+    <div class="container">
+      <div class="news-card" data-reveal>
+        <div>
+          <h2>Get $10 off your first order</h2>
+          <p class="lead">Join 40,000 neighbours who get weekly recipes, seasonal picks and early access to deals.</p>
+          <form class="news-form" data-newsletter novalidate>
+            <label class="sr-only" for="email">Email address</label>
+            <input id="email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+            <button class="btn" type="submit"><span class="btn-label">Subscribe</span><svg class="ico ico-send" aria-hidden="true"><use href="#i-send"></use></svg></button>
+          </form>
+          <p class="form-msg" role="status" aria-live="polite"></p>
+        </div>
+        <div class="news-art" aria-hidden="true">
+          <span class="float n1"><svg class="art"><use href="#i-honey"></use></svg></span>
+          <span class="float n2"><svg class="art"><use href="#i-juice"></use></svg></span>
+          <span class="float n3"><svg class="art"><use href="#i-cookie"></use></svg></span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="index.html" aria-label="Olive and Oat Market, home"><svg class="logo-mark" aria-hidden="true"><use href="#i-logo"></use></svg><span>Olive &amp; Oat<small>Market</small></span></a>
+        <p class="footer-about">A neighbourhood supermarket with a soft spot for local farms, honest prices and very fast vans.</p>
+        <ul class="footer-contact">
+          <li><svg class="ico" aria-hidden="true"><use href="#i-phone"></use></svg>(555) 014-0000</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-clock"></use></svg>Every day, 7 am to 11 pm</li>
+        </ul>
+      </div>
+      <div><h4>Shop</h4><ul class="footer-links"><li><a href="shop.html?cat=fruits">Fruits</a></li><li><a href="shop.html?cat=vegetables">Vegetables</a></li><li><a href="shop.html?cat=bakery">Bakery</a></li><li><a href="shop.html?cat=dairy">Dairy &amp; Eggs</a></li><li><a href="#deals">Today's deals</a></li></ul></div>
+      <div><h4>Help</h4><ul class="footer-links"><li><a href="#how">Delivery info</a></li><li><a href="#box">Fresh box</a></li><li><a href="#stores">Find a store</a></li><li><a href="#newsletter">Newsletter</a></li></ul></div>
+      <div><h4>Company</h4><ul class="footer-links"><li><a href="#categories">Our aisles</a></li><li><a href="#how">Our promise</a></li><li><a href="#stores">Our stores</a></li><li><a href="shop.html">Shop online</a></li></ul></div>
+    </div>
+    <div class="footer-word" aria-hidden="true">Olive &amp; Oat</div>
+    <div class="footer-bottom"><span>&copy; <span data-year>2026</span> Olive &amp; Oat Market. A demo website: the store, products and people are made up.</span><span>Made with fresh ingredients</span></div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" data-to-top aria-label="Back to top">
+  <svg class="ring" viewBox="0 0 54 54" aria-hidden="true"><circle class="ring-bg" cx="27" cy="27" r="24"/><circle class="ring-fg" cx="27" cy="27" r="24"/></svg>
+  <svg class="ico" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/store.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
